@@ -1,0 +1,6 @@
+@PaymentgateWayMicroservice_HostAddress = http://localhost:5013
+
+GET {{PaymentgateWayMicroservice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
